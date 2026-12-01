@@ -13,7 +13,7 @@ bounty on [make.fun](https://make.fun/r/fntpv568).
 
 > v3.0.0 — Chair officially reclassified as wardrobe. Seat capacity reduced from 1 person to 0, plus 14 shirts.
 
-112 characters. One line, no picture, no code, no link — the writing stands
+109 characters. One line, no picture, no code, no link — the writing stands
 or falls on its own.
 
 ## How it runs
